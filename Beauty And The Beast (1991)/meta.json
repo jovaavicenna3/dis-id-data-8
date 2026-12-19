@@ -1,0 +1,62 @@
+{
+  "title": "Beauty And The Beast (1991)",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Beauty And The Beast (1991).mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesia_cc",
+      "lang": "id",
+      "label": "Indonesia (CC)",
+      "file": "subs/indonesia_cc.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 998,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 1469,
+      "default": false
+    },
+    {
+      "id": "arabic",
+      "lang": "ar",
+      "label": "Arabic",
+      "file": "subs/arabic.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 851,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt0101414",
+  "createdAt": "2026-12-19T10:56:11Z",
+  "imdbId": "tt0101414",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    },
+    {
+      "id": "audio_ar",
+      "lang": "ar",
+      "label": "Arabic",
+      "default": false,
+      "uri": "audio_ar/index.m3u8"
+    }
+  ]
+}
